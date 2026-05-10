@@ -29,6 +29,6 @@ steps:
 
 - task: PublishBuildArtifacts@1
   inputs:
-    PathtoPublish: '''$(System.DefaultWorkingDirectory)/build.zip'''
+    PathtoPublish: '$(System.DefaultWorkingDirectory)/build.zip'
     ArtifactName: 'frontend-artifacts'
     publishLocation: 'Container'
